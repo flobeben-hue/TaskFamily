@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="theme-color" content="#302b63" />
+    <meta name="description" content="Gérez les tâches et récompenses de vos enfants" />
+
+    <!-- PWA iOS -->
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta name="apple-mobile-web-app-title" content="TaskFamily" />
+    <link rel="apple-touch-icon" href="icon-192.png" />
+
+    <!-- PWA Android -->
+    <link rel="manifest" href="%PUBLIC_URL%/manifest.json" />
+
+    <title>TaskFamily ⭐</title>
+
+    <style>
+      * { box-sizing: border-box; margin: 0; padding: 0; }
+      body {
+        background: #0f0c29;
+        -webkit-tap-highlight-color: transparent;
+        -webkit-touch-callout: none;
+        overscroll-behavior: none;
+      }
+      #root { min-height: 100vh; min-height: 100dvh; }
+    </style>
+  </head>
+  <body>
+    <noscript>Cette application nécessite JavaScript.</noscript>
+    <div id="root"></div>
+  </body>
+</html>
